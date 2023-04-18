@@ -1,5 +1,3 @@
-# Build
-
 ## Install all packages
 
 ```bash
