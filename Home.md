@@ -1,1 +1,1 @@
-Welcome to the fvtt-advanced-macros wiki!
+Welcome to the Advanced Macros wiki!
